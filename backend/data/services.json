@@ -1,0 +1,42 @@
+[
+  {
+    "id": "srv_1",
+    "name": "The Royal Cut",
+    "price": 45,
+    "duration": 45,
+    "category": "Haircut",
+    "description": "Precision haircut tailored to your head shape, complete with a scalp massage, premium shampoo wash, and expert styling with high-end pomades."
+  },
+  {
+    "id": "srv_2",
+    "name": "Classic Beard Sculpting",
+    "price": 35,
+    "duration": 30,
+    "category": "Grooming",
+    "description": "Bespoke beard trimming and shaping styled to your face structure. Finished with premium beard oils, a relaxing hot towel, and straight-razor cheek styling."
+  },
+  {
+    "id": "srv_3",
+    "name": "Luxury Hot Shave",
+    "price": 50,
+    "duration": 45,
+    "category": "Shave",
+    "description": "Traditional hot lather straight-razor shave. Includes pre-shave essential oils, multi-stage hot towels, skin massage, and a soothing post-shave cold stone compress."
+  },
+  {
+    "id": "srv_4",
+    "name": "Royal Grooming Package",
+    "price": 75,
+    "duration": 80,
+    "category": "Combo",
+    "description": "Our signature combination of The Royal Cut and Classic Beard Sculpting, plus an extended essential oil scalp massage and charcoal sheet mask."
+  },
+  {
+    "id": "srv_5",
+    "name": "Rejuvenating Charcoal Facial",
+    "price": 40,
+    "duration": 30,
+    "category": "Facial",
+    "description": "Deep-cleansing skin therapy featuring activated charcoal mask, pore steaming, blackhead removal, exfoliating scrub, and a cooling herbal hydration mist."
+  }
+]

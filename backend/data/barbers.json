@@ -1,0 +1,26 @@
+[
+  {
+    "id": "barb_1",
+    "name": "Marcus Aurelius",
+    "role": "Master Barber",
+    "experience": "12 years",
+    "specialty": "Classic Scissor Cuts & Straight Razor Shaves",
+    "bio": "Founder and lead stylist. Dedicated to preserving the traditional Italian art of gentlemen's grooming."
+  },
+  {
+    "id": "barb_2",
+    "name": "Julian the Groomer",
+    "role": "Senior Barber",
+    "experience": "8 years",
+    "specialty": "Modern Fades, Textured Crop, & Hair Tattooing",
+    "bio": "A modern artist specializing in contemporary trends, razor sharp fades, and freestyle patterns."
+  },
+  {
+    "id": "barb_3",
+    "name": "Valerius Blade",
+    "role": "Precision Stylist",
+    "experience": "4 years",
+    "specialty": "Beard Architecting & Head Shaves",
+    "bio": "Obsessed with perfect lines and angles. Valerius treats every beard as a high-fidelity sculpture."
+  }
+]
